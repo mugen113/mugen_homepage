@@ -75,8 +75,6 @@ menuToggle.addEventListener("click", () => {
 
   globalNav.classList.toggle("is-open");
   
-alert(globalNav.className);
-  
 });
 
 // メニューを選択したら閉じる
