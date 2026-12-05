@@ -2011,3 +2011,66 @@ img {
 
 }
 
+/* 作品画像の拡大表示 */
+
+#image-modal {
+
+  display: none;
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 9999;
+
+  background: rgba(0, 0, 0, 0.85);
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+
+}
+
+#image-modal.active {
+
+  display: flex;
+
+}
+
+#modal-image {
+
+  max-width: 90%;
+
+  max-height: 85vh;
+
+  width: auto;
+
+  height: auto;
+
+  object-fit: contain;
+
+  border-radius: 10px;
+
+}
+
+.modal-close {
+
+  position: absolute;
+
+  top: 20px;
+
+  right: 25px;
+
+  font-size: 36px;
+
+  color: white;
+
+  background: none;
+
+  border: none;
+
+  cursor: pointer;
+
+}
