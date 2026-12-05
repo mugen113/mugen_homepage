@@ -74,7 +74,9 @@ menuToggle.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", !isOpen);
 
   globalNav.classList.toggle("is-open");
-
+  
+alert(globalNav.className);
+  
 });
 
 // メニューを選択したら閉じる
