@@ -59,3 +59,33 @@ document.addEventListener("keydown", (event) => {
   }
 
 });
+
+// スマホメニューの開閉
+
+const menuToggle = document.querySelector(".menu-toggle");
+
+const globalNav = document.querySelector(".global-nav");
+
+menuToggle.addEventListener("click", () => {
+
+  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+  menuToggle.setAttribute("aria-expanded", !isOpen);
+
+  globalNav.classList.toggle("is-open");
+
+});
+
+// メニューを選択したら閉じる
+
+globalNav.querySelectorAll("a").forEach((link) => {
+
+  link.addEventListener("click", () => {
+
+    menuToggle.setAttribute("aria-expanded", "false");
+
+    globalNav.classList.remove("is-open");
+
+  });
+
+});
