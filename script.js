@@ -14,7 +14,9 @@ const modalClose = document.querySelector(".modal-close");
 
 workImages.forEach((img) => {
 
-  img.parentElement.addEventListener("click", () => {
+  const button = img.closest(".work-image");
+
+  button.addEventListener("click", () => {
 
     modalImage.src = img.src;
 
