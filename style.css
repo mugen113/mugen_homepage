@@ -2011,3 +2011,12 @@ img {
 
 }
 
+@media (max-width: 650px) {
+
+  .global-nav.is-open {
+
+    display: flex !important;
+
+  }
+
+}
