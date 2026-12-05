@@ -68,7 +68,6 @@ const globalNav = document.querySelector(".global-nav");
 
 menuToggle.addEventListener("click", () => {
   
-alert("メニューのボタンが押されました！");
 
   const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
 
