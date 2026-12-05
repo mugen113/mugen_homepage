@@ -1,3 +1,5 @@
+
+
 // 作品画像の拡大表示
 
 const workImages = document.querySelectorAll(".work-image img");
@@ -8,6 +10,8 @@ const modalImage = document.getElementById("modal-image");
 
 const modalClose = document.querySelector(".modal-close");
 
+// 画像をクリックしたとき
+
 workImages.forEach((img) => {
 
   img.parentElement.addEventListener("click", () => {
@@ -16,7 +20,7 @@ workImages.forEach((img) => {
 
     modalImage.alt = img.alt;
 
-    modal.classList.add("active");
+    modal.showModal();
 
   });
 
@@ -26,7 +30,7 @@ workImages.forEach((img) => {
 
 modalClose.addEventListener("click", () => {
 
-  modal.classList.remove("active");
+  modal.close();
 
 });
 
@@ -36,7 +40,7 @@ modal.addEventListener("click", (event) => {
 
   if (event.target === modal) {
 
-    modal.classList.remove("active");
+    modal.close();
 
   }
 
@@ -46,11 +50,10 @@ modal.addEventListener("click", (event) => {
 
 document.addEventListener("keydown", (event) => {
 
-  if (event.key === "Escape") {
+  if (event.key === "Escape" && modal.open) {
 
-    modal.classList.remove("active");
+    modal.close();
 
   }
 
 });
-
