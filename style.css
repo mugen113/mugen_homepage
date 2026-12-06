@@ -375,11 +375,7 @@ img {
 
 .hero-visual {
 
-  width: 46%;
-
-  max-width: 500px;
-
-  position: relative;
+  display: none;
 
 }
 
